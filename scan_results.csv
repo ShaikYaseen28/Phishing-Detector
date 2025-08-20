@@ -1,0 +1,10 @@
+Timestamp,URL,Final Result,Domain Age (days),SSL Certificate,Google Index,Special Characters,IP Address
+2025-08-16 12:52:03,www.google.com,✅ Safe,10197.0,Valid,Indexed,No,142.250.182.78
+2025-08-16 13:00:46,www.google.com,✅ Safe,10197.0,Valid,Indexed,No,142.251.43.46
+2025-08-16 13:01:31,www.linked.in,✅ Safe,7486.0,Valid,Indexed,No,108.174.10.24
+2025-08-16 13:02:05,https://www.linkedin.com/feed/,✅ Safe,8322.0,Valid,Indexed,No,150.171.22.12
+2025-08-16 13:03:12,www.freeaccountupdate.com,⚠️ Suspicious,,Invalid,Indexed,No,
+2025-08-16 13:45:21,http://update-paypal.com,⚠️ Suspicious,388.0,Valid,Indexed,Yes,103.224.212.204
+2025-08-16 13:45:43,http://secure-login-facebook.ga,❌ Likely Phishing,,Invalid,Indexed,Yes,
+2025-08-19 13:34:43,www.gmail.com,✅ Safe,10964.0,Valid,Indexed,No,142.250.67.37
+2025-08-20 09:38:10,www.instagram.com,✅ Safe,7746.0,Valid,Indexed,No,57.144.210.34
